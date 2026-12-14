@@ -1,5 +1,5 @@
 # CMake import std
-A demonstration of import std in Visual Studios, VS Code, and from command line.
+A demonstration of import std in Visual Studios, VS Code, and from command line. Works with MSVC, Clang & GCC.
 
 ## Setup
 - Install and/or update Visual Studios to version 17.14.47 (help -> about should show ``Version 17.14.47 (December 2026)`` or newer)
@@ -34,3 +34,12 @@ Older versions may not work or may require different CMake setups.
 
 ### Powershell
 <img width="1217" height="622" alt="image" src="https://github.com/user-attachments/assets/a02d374e-78a5-44a5-ad83-24836736159e" />
+
+### Windows Clang
+<img width="1213" height="731" alt="image" src="https://github.com/user-attachments/assets/283bf36f-6a3e-4e98-90da-09009a9678e9" />
+
+### Linux GCC
+<img width="885" height="385" alt="image" src="https://github.com/user-attachments/assets/90af3b3c-4d0e-47e7-8eba-a103281b36c6" />
+
+### Linux Clang
+<img width="937" height="388" alt="image" src="https://github.com/user-attachments/assets/fd595853-f7a1-4379-8782-8c9edb261a9b" />
